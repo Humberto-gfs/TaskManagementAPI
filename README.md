@@ -16,7 +16,7 @@ O projeto segue os princípios de Clean Architecture, separado em camadas:
 
 - .NET 8.0
 - Entity Framework Core 8.0
-- SQLite
+- MySQL
 - MediatR (CQRS)
 - FluentValidation
 - JWT Authentication
